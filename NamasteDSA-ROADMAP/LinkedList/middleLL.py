@@ -43,3 +43,10 @@ while curr:
     curr = curr.next
 
 print(res)  # Output: [3, 4, 5]
+
+#simple 3 points pseudocode to remeber this-
+#1 Initialize two pointers, slow and fast, both starting at the head of the linked list.
+#2 Move the slow pointer one step at a time and the fast pointer two steps at a time until the fast pointer reaches the end of the list.
+#3 When the fast pointer reaches the end, the slow pointer will be at the middle node of the linked list. Return the slow pointer
+
+#this comes from "if faster pointer runs twice it always twice the distance of slower pointer so when faster pointer reaches end slower pointer will be at middle"
