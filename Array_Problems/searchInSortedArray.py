@@ -11,11 +11,11 @@ def searchInSortedArray(nums, target):
     while left <= right:
         mid = left + (right - left) // 2
         
-        if nums[mid] == target:
+        if nums[mid] == target: # if the middle element is equal to the target, we have found the target and return its index
             return mid
-        elif nums[mid] < target:
+        elif nums[mid] < target: # if the middle element is less than the target, we know that the target must be in the right half of the array, so we move the left pointer to mid + 1
             left = mid + 1
-        else:
+        else: # if the middle element is greater than the target, we know that the target must be in the left half of the array, so we move the right pointer to mid - 1    
             right = mid - 1
             
     return -1
@@ -31,4 +31,3 @@ if __name__ == "__main__":
     print(searchInSortedArray([], 1))                # Output: -1
     print(searchInSortedArray([1], 1))               # Output: 0
     print(searchInSortedArray([1], 2))               # Output: -1
-    
