@@ -27,3 +27,18 @@ heights4 = [1,2,1]
 print(containerWithMostWater(heights1)) # Output: 49
 print(containerWithMostWater(heights2)) # Output: 1
 print(containerWithMostWater(heights3)) # Output: 16        
+
+
+#simpe steps pseudocode to remeber the logic of the code
+#1. Start with 2 pointer at both ends of the array
+#2. Store maxArea in variable , maxArea=0
+          # length = r-l
+          #breadth = min(heights[l], heights[r])
+          #currentArea = length * breadth
+          #maxArea = max(maxArea, currentArea)
+#3. Move the pointer with smaller height towards the other pointer  
+            #if heights[l] <= heights[r]:
+                #l = l + 1
+            #else:
+                #r = r - 1      
+                
